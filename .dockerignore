@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+README.md
+ANALYSIS_SUMMARY.md
+QUICK_START.md
+.streamlit/
+*.md
