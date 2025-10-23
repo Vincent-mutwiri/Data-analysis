@@ -1,0 +1,413 @@
+Name of the Startup,Have you received any funding to date?,How much funding have you received?,What is/are the type/s of the funding?(Select all that apply),Are you currently actively fundraising or planning to in the next 6–12 months?,"If yes, how soon do you plan to raise funds?",What type of funding are you seeking?,What stage of fundraising readiness are you currently at?,Which investment readiness support do you need most from the accelerator?,"Do you already have a lead investor, advisor, or board member involved?","If debt-funded, how are you making progress with repayments, or if not yet, when is the first instalment falling due and for how long will you be settling the debt?",How much funding do you need to take your company to the next milestone?,What challenges have you encountered while fundraising for your product?,What documents do you currently have?,What type of governance structure do you have in place? ,"Have you established relationships with potential investors, and if so, how?",How would you rate your current approach to investor relations?,Which investors do you already have a relationship with?,Are there any investors you would wish to connect with over the next 1-3 months?,How comfortable are you with pitching your startup to potential investors?,Who from your team leads fundraising discussions and how much of their time does it take?,"What is your ideal fundraising milestone during or shortly after the accelerator?
+   - Example: “Build investor pipeline”, “Kick off a raise”, “Prepare full investor data room” etc",Do you have a governance structure in place?,Has your business ever undergone a change in its organization structure?,Select the taxes that your company is registered for in Kenya:,Has your business been registered with the Office of the Data Protection Commissioner?,"Have you registered your intellectual property (copyright, trademark etc.)?",What are your current legal or compliance priorities?,Have you already formalized your company structure?,Have you already formalized your company structure?,Do you currently have legal support in place?,What type of legal/tax support format would be most helpful to you? (Select all that apply),Are you preparing for any of the following in the next 6–12 months?,"What is one legal/tax milestone you want to achieve during the accelerator?
+   (Example: “Complete data protection compliance,” “Secure IP filings,” “Structure correct ESOP for hires”)","Year Company Registered - this is important for AWS
+Startup credit program eligibility.",Technical person contact like the CTO,Email (with company domain):,Business Address:,Company Website address:,How can we assist:,"Brief description of business and motivation as why
+AWS should see you as a Startup. Year founded,
+developing MVP, looking to access Startup funding
+from AWS and join an Accelerator etc.:",AWS Account ID/s,"Root email address/s (associated with your AWS
+Account ID/s)","Current and past AWS credits redeemed. For
+example, $5000 AWS Activate. Please email a
+snippet of the Credits page for expiry dates etc.",Timeline to receive a proposal:,Current hosting provider or on-premise:,Current monthly spend with hosting provider in US$:,When do you plan to migrate to AWS:,"AWS services you are likely to use EC2, RDS, S3
+etc:",Monthly budget on AWS:,Project budget:,Expected project end date:,"What are the problems you are currently facing? 
+The current hosting provider:",Current Tech Stack i.e Windows or Linux,Compliance requirements:,Accelerator or VC Previously associated with:,Did you receive any AWS sponsorship from the above mentioned?,Maintenance and Support team size:,Workload name i.e Application name:,What type of support format do you find most effective for solving your business challenges? (Select all that apply),What level of engagement do you prefer with experts?,Are there any specific industries or domains where you prefer the expertise of the program expert to lie?,What outcomes or goals do you hope to achieve through the engagement with a program expert?,Which areas do you prioritize for expert or mentor matching? (Select up to three),If the program only focused on helping you achieve 3 things with the 14 weeks of support what would these priority areas be in order for you to feel you got value?,What support or resources do you need from the accelerator program to achieve your milestones?,What is one key problem you would want an expert to help you solve in the first 30 days of the accelerator?,"As you begin the Spark Accelerator Program, what are you excited about?",What metrics or indicators do you use to measure success?,What type of data do you currently collect?,What data collection tools do you currently use?,Any member of your team with M&E knowledge/skills?,How often do you prepare reports to measure the progress of implementation?,Do you/have you documented lessons learned?,"Do you capture and measure outputs, outcomes, and Impact? If yes, how often?",What would success mean for you at the end of the program?,What are your top 3 goals for this accelerator?
+Oye Platform Solutions,Yes,667944,"Equity investment (angel, VC, syndicate), Convertible instrument (SAFE/Note), Friends & family / bootstrapped",Yes – actively raising now,Currently fundraising,"Equity investment, Strategic corporate investment (e.g., Safaricom / M-PESA / Corporate VC)",We have a complete investor data room prepared,Investor introductions / capital matchmaking,No – but seeking one,"Oye is not taking any debt funding at this time, so there are no repayments, due dates, or debt settlement schedules to report. Growth is being supported through equity investment and strategic collaborations.",USD 3.5million ,"Oye’s fundraising challenges include investor difficulty in understanding its unique product and business model, and concerns over currently low ARR—even though the company is strategically focused on maintaining strong unit economics and ensuring profitable customer acquisition. ","Business Plan, Financial Model, Audited Financials, Management Accounts, Business Incorporation Documents, Comprehensive Capitalization Table, Pitch Deck",Both,"Yes, Oye has established relationships with potential investors by engaging hundreds of them through direct calls, sharing detailed pitch decks, and providing regular quarterly business updates.","Oye’s current approach to investor relations is robust and proactive. By reaching out to hundreds of potential investors through personalized calls, regularly sharing pitch decks, and issuing quarterly business updates, the company demonstrates transparency, engagement, and strategic communication. This method has helped build credibility, secure strategic partnerships like Britam BetaLab, and maintain ongoing interest and dialogue for future investment opportunities.","Oye already has established relationships with:
+
+BetaLab (Britam): Britam’s innovation and incubation hub, BetaLab, which has invested KES 5 million to support insurance integration and fuel credit services for boda boda riders. This partnership has resulted in embedded insurance products on Oye’s platform and strategic collaboration for scalable inclusive financial solutions.
+
+Akili VC: An additional investor engaged through regular outreach, deck sharing, and ongoing business updates.","Equitable Ventures, Safaricom Corporate Ventures",5,Our CEO Kevin Mutiso,The ideal fundraising milestone for Oye during or shortly after the accelerator is to receive fresh funding from new investors—while also preparing a full investor data room and actively growing the investor pipeline through targeted engagement and regular business updates.,Yes,Yes,"Corporate Income Tax, Excise Duty",Yes,Yes,"Company structure (e.g., holding company, subsidiaries, shareholding setup), Intellectual property (IP protection, trademarks, patents), Contracting and partnership agreements, Data protection & privacy compliance (e.g., GDPR, NDPR, CBK regulations), Licensing or regulatory approvals (sector-specific), Tax structuring and reporting",Yes – fully incorporated and structured (holding + operating entities),Yes – fully incorporated and structured (holding + operating entities),Yes – in-house counsel,Compliance checklist or readiness diagnostic,"Fundraising / term sheet negotiation, Expansion into new markets (cross-border legal setup)","One key legal milestone Oye aims to achieve during the accelerator is to ""obtain a Digital Credit Provider (DCP) licence,"".",2021,Luke Tendayi,luke.tendayi@oye-app.com,"3rd Trific Tower, Two Rivers",www.oye.ke,"Oye would need help to migrate our current infrastructure from Microsoft Azure to AWS. Our architecture currently leverages PostgreSQL Flexible Server with multiple tenant databases, Azure Key Vault for secrets management, Azure Container Apps, managed SSL certificates, and Azure Static Web Apps. We seek to re-architect and optimize this environment on AWS by migrating databases to Amazon RDS for PostgreSQL, adopting the AWS equivalent of Key Vault (AWS Secrets Manager or AWS KMS), leveraging AWS services for static web hosting (e.g., S3 + CloudFront), deploying containers via ECS or EKS, and implementing AWS Certificate Manager for SSL management. Additionally, we plan to re-evaluate our system design for scalability, resilience, and cost efficiency while integrating AWS AI/ML services into our workflows and analytics.","Oye founded in 2022, is a fintech and mobility platform serving Kenya’s boda boda ecosystem with a live solution already in the market. We are now scaling our operations, expanding our microservices architecture, and seeking to leverage AWS AI resources to enhance analytics and workflow automation. Access to AWS Startup funding and accelerator programs will help us optimize costs, drive innovation, and accelerate growth as we expand critical financial and mobility services to underserved communities.",Not applicable,Not applicable,Not applicable,2 days from kick off call,Microsoft Azur,$700 - $1500,As soon as possible,"Amazon EC2, AWS Fargate, Amazon ECS, Amazon EKS, AWS Lambda, Elastic Load Balancing, Amazon RDS (PostgreSQL), Amazon Aurora, Amazon S3, Amazon EFS, Amazon DynamoDB, AWS Secrets Manager, AWS KMS, AWS Certificate Manager, Amazon CloudFront, Amazon Route 53, Amazon Lex, Amazon Connect, Amazon Chime SDK, Amazon Pinpoint, Amazon SNS, Amazon Athena, Amazon Redshift, AWS Glue, Amazon SageMaker, AWS Bedrock, Amazon CloudWatch, AWS X-Ray, AWS Organizations, AWS IAM, AWS CodePipeline, AWS CodeBuild, AWS CodeDeploy, AWS Elastic Beanstalk, AWS Amplify",$1000 - 10000,s150000,6/30/2027,Cannot scale,Linux,This question is not clear. Kindly elaborate on call.,"We have not received credits but were part of Bima Lab Accelarator, Beta Lab Accelarator",No credit received,1 person ,OTIIS -Oye Technology Information and Intelligence and System,One-on-one advisory sessions (deep dive with an expert),High involvement – hands-on co-building / project-style engagement," Expertise in building, training, and managing high-performing agent networks will directly support Oye’s goals of expanding and improving its agent-driven outreach and service delivery.","Build and implement an effective agent training and onboarding framework that ensures high data quality, integrity, and operational diligence.
+
+Improve recruitment and performance management systems to attract and retain skilled agents in both current and new target regions.
+
+Establish best practices for field team accountability, including daily reconciliation protocols and transparent commission structures.
+
+Ultimately, support more efficient and scalable distribution, accelerating Oye’s expansion and strengthening customer engagement.","Product Strategy / UX / Technical Architecture, Partnership Structuring / Corporate Deal Advisory, Leadership / Team / Operations","1. Complete M-Pesa Integration and Transaction Bundling: Achieve full integration with M-Pesa, enabling seamless bundling of airtime purchases and transparent management of transaction fees for all customers and agents, enhancing user experience and revenue streams.
+
+2. Develop and Scale Agent Training: Build and implement a robust agent training and performance management system that ensures integrity, accountability, and operational excellence across field teams as Oye expands geographically.
+
+3. Access AWS Credits: Leverage AWS Activate Credits to optimize cloud infrastructure, improve system scalability, enhance data security, and support technology-driven growth across new and existing markets.","1. Access to AWS Credits: Provision of AWS Activate Credits and cloud infrastructure resources to improve system performance, data security, and cost efficiency as Oye expands.
+
+2. Agent Training Know-how: Best practice frameworks, tools, and mentorship to build and scale a high-quality agent training and performance management program, strengthening both recruitment and accountability.
+
+3.  Strategic Partnerships & Network: Connections to industry partners and networks—especially through Safaricom and M-Pesa—for faster onboarding of new distribution locations and market entry","M-Pesa integration, including full bundling of airtime purchases and transaction fees for all customers and agents. ",Oye is most excited about the opportunity to be onboarded as a Safaricom vendor through the Spark Accelerator Program and to partner directly with Safaricom and M-Pesa Africa on impactful solutions that improve the lives of Kenya’s boda boda drivers.,"Location and Partner Expansion: Number of active deployment sites and fuel or financial service partnerships established.
+
+Revenue and Average Revenue Per User (ARPU): Financial health indicators including overall revenue and ARPU.
+
+Customer Engagement and Retention: Loyalty program participation, repeat usage, customer feedback, and churn rates.","1. Customer Profiles: Rider registration data, demographic details, payment preferences, and phone numbers.
+
+2. Transaction Histories: Detailed logs of fuel purchases, credit disbursements, repayments, insurance enrollments, and loyalty program activity.
+
+3. Operational Metrics: Marshal shift activations, field agent performance, and commission payments.
+
+4. Partner Records: Reconciliation data from petrol stations and insurance partners, including daily sales summaries and payment confirmations.
+
+5. Engagement and Activation: Data on campaign participation, open day events, usage rates, and customer feedback.
+
+","1. Oye Mobile App and USSD Platform: Core tools through which rider registrations, fuel purchases, loan repayments, and insurance-related transactions are recorded in real time.
+
+2. Partner Integration Dashboards: Systems connected to petrol stations and insurers for daily reconciliation, commission monitoring, and transaction verification.
+
+3. PostgreSQL Databases and Cloud Dashboards: Serve as the backend infrastructure for securely storing, analyzing, and visualizing operational and customer data, ensuring consistent access and analysis across teams.
+
+4. Manual Reconciliation Logs: Used by field marshals and station managers to cross-verify fuel transactions and commissions on-site, ensuring data accuracy and integrity.
+
+",No,"Weekly, Monthly, Quarterly, Annual",Yes we do.,"Yes. Daily, weekly, monthly, annually.","1. Achieving full M-Pesa integration and transaction bundling, allowing seamless payments and airtime purchases for all riders and agents.
+
+2. Implementing a robust agent training and accountability system, resulting in high-quality onboarding and greater operational integrity across all new and existing service locations.
+
+3. Securing AWS credits and optimizing cloud infrastructure, supporting reliable scalability and data management as Oye expands.","Complete M-Pesa Integration and Transaction Bundling: Achieve seamless integration with M-Pesa across all service locations, including the ability to bundle airtime purchases and transparently manage transaction fees for customers and agents.  Develop and Scale Agent Training: Build and implement a robust agent training and performance management system to ensure high standards of integrity, accountability, and operational excellence as Oye expands its service footprint.  Access AWS Credits and Optimize Infrastructure: Secure AWS Activate Credits and technical mentorship to optimize cloud infrastructure, supporting reliable scalability and efficient data management for accelerated growth."
+GOPAY LIMITED,NO,N/A,Friends & family / bootstrapped,Yes – planning to raise soon,3-6 months,"Grant funding, Equity investment, Strategic corporate investment (e.g., Safaricom / M-PESA / Corporate VC)",We have a basic financial model but it needs refinement,"Pitch narrative & storytelling, Financial model / unit economics structuring, Valuation strategy / dilution planning, Legal support (term sheets, cap table review, deal structuring), Investor introductions / capital matchmaking, Post-investment governance & reporting",No – but seeking one,N/A,"KES. 75,000,000",Lack of commitment of funds,"Business Incorporation Documents, Comprehensive Capitalization Table, Pitch Deck",Advisory Board,"Yes. We engaged several potential investors by sharing our vision, traction, and offering opportunities for equity participation. However, none proceeded to commitment, and the discussions and engagement were eventually discontinued.",I would rate our current approach to investor relations as developing but improving,None,"Yes. We are seeking to connect with strategic investors in the mobility, fintech, and infrastructure sectors, particularly those with experience in scaling digital payment ecosystems across Africa. We are especially interested in partners who can provide not just funding, but also technical expertise, regulatory support, and market access",3,"The Co-founders and board chair, not so much time. We concentrated on building the products.",Kick off a raise,Yes,Yes,Corporate Income Tax,Yes,No,"Company structure (e.g., holding company, subsidiaries, shareholding setup), Intellectual property (IP protection, trademarks, patents), Contracting and partnership agreements, Data protection & privacy compliance (e.g., GDPR, NDPR, CBK regulations), Tax structuring and reporting",Yes – basic incorporation but needs restructuring,Yes – basic incorporation but needs restructuring,Occasional support / case-by-case,"Group masterclass/structured legal playbook (e.g., “How to structure for scale or investment”), 1:1 advisory sessions (case-specific guidance), Document review & template support (MoUs, shareholder agreements, etc.), Compliance checklist or readiness diagnostic, Legal partner matchmaking for long-term support","Fundraising / term sheet negotiation, Corporate partnership or pilot agreement, Hiring across multiple jurisdictions","Secure IP filings, Structure correct ESOP for hires",7th March 2022,Migwi Julius,julius@gopay.ke,"4th floor, Longonot Place, Kijabe street, Nairobi, Kenya. ",https://gopay.ke/,"1. Expert guidance on API integrations with M-Pesa, regulatory systems, and third-party platforms to enhance system stability.
+2. Software development mentorship, including best practices for backend, mobile, and AI-driven features.
+3. Infrastructure support, such as cloud resources (AWS credits), hosting, and performance optimization tools.","GoPay Limited is a technology-driven platform digitizing public transport in Kenya. Founded in 7th March 2022, we have developed a working MVP that is live with multiple SACCOs and bus operators, generating revenue and demonstrating strong adoption.
+
+We are seeking startup funding and support from AWS to scale our infrastructure, enhance AI-driven features, and improve platform stability. Participation in the AWS Accelerator will provide us access to cloud resources, technical mentorship, and networking opportunities, enabling GoPay to expand, optimize operations, and become a scalable, data-driven mobility and fintech solution.","ID: 471112974910     
+ID: 554560200039
+ID: 637423338575","ID: 471112974910
+Email Address: aws@gopay.ke
+     
+ID: 554560200039
+Email Address: aws.1@gopay.ke
+
+ID: 637423338575 (Permanently Closed)
+Email Address: supermetro@gopay.ke",$300,Immediate,AWS,$680,N/A,"Amazon EC2 – to run our scalable back-end applications that power real-time fare collection, crew wallets, and fleet management.
+Amazon RDS – to securely store, query, and manage structured transaction and customer data with high availability and reliability.
+Amazon S3 – for storage of reports, receipts, insurance documents, and integration files, ensuring durability and secure access.",$680,"$36,000",12/31/2026,High cost,Linux,"1. Data Security and Privacy
+2. Access Control & Identity Management:
+3. Use AWS IAM to manage user permissions
+4. Monitoring & Logging
+5. Backup & Disaster Recovery
+6. Regulatory & Contractual Compliance",Safaricom Spark Accelerator ,Application in review,20,GOPAY,"One-on-one advisory sessions (deep dive with an expert), Group workshops/masterclasses (learning with peers), Roundtable discussions/peer learning exchanges, Office-hours style drop-in sessions, Done-with-you implementation clinics (e.g. build dashboards/pitch deck/pricing live)",High involvement – hands-on co-building / project-style engagement,Business Strategy and Scaling in mobility technology,"1. Product Optimization and Scalability
+2. Enhanced Market Positioning and Adoption
+3. Refined Business and Revenue Model
+4. Improved Investor Readiness and Fundraising Capacity
+5. Strengthened Team Skills and Operational Efficiency","Go-To-Market / Sales / Distribution Strategy, Financial Modeling / Fundraising / Investor Readiness, Leadership / Team / Operations","1. Commercial Integration with Safaricom/M-PESA
+2. Market Expansion & Distribution Partnerships
+3. Investor Readiness & Growth Acceleration","1. Technical Support
+2. Strategic Partnerships
+3. Funding and Investor Access
+4. Business Mentorship
+5. Marketing and Market Access",Revise and strengthen our financial and revenue models to align with our current traction and growth strategy,We are very excited about the opportunity to collaborate with Safaricom and key ecosystem partners to scale our innovations and strengthen our digital infrastructure for public transport payments and logistics across Kenya.,"1. Number of Buses Active per Day – to track adoption and daily platform utilization.
+2. Digital Fare Transaction Volumes per Day – to measure customer engagement and cashless uptake.
+3. Number of Parcels Sent per Day – to assess the growth and efficiency of our logistics and delivery module.
+4. Corresponding Daily Sales Revenue  – to monitor financial performance and overall business health.","GoPay collects data across three main categories to support operations, enhance user experience, and inform decision-making:
+
+1. Vehicle Data – Includes details to efficiently manage fleets:
+2. Vehicle number plates
+3. Carrying capacity
+4. Company-assigned fleet numbers
+
+User Data (KYC) – Categorized by role (investors, passengers, drivers, support staff):
+1. Full names
+2. Email addresses
+3. Phone numbers
+4. Device IDs
+5. Transaction Data – Captured for accurate financial tracking and reconciliation:
+6. M-Pesa transaction IDs and amounts,Transaction timestamps","To manage, process, and analyze this data effectively, GoPay uses:
+1. MySQL – for structured data storage
+2. Custom dashboards – for analytics and reporting
+3. Daraja REST APIs – for payment and system integrations
+4. Kafka – for real-time data streaming and processing
+5. Server logs & Google Analytics – for event tracking, user activity monitoring, and performance insights",No,"No, instead we have live performance dashboards that show daily, weekly and monthly data sets. ",No. We address lessons learnt by developing tools or functions on our suite of products,"Yes. From time to time, through our online dashboards","1. Expanded Adoption
+Onboard additional PSV operators, SACCOs, and active buses, driving growth in digital fare transactions and parcel services.
+
+2. Improved Revenue Model
+Enhance monetization strategies to increase profitability and diversify revenue streams.
+
+3. Technical Strengthening
+Upgrade APIs, improve platform stability, and deploy AI-driven features for better integration and user experience.
+
+4. Strategic Partnerships
+Establish meaningful collaborations with transport operators, financial institutions, and regulators to expand reach and credibility.
+
+5. Investor Readiness
+Refine business model, financial projections, and pitch materials to attract follow-on investment.
+
+6. Validated Product-Market Fit
+Demonstrate strong adoption and customer satisfaction, confirming GoPay’s impact, scalability, and market readiness.",1.Scale GoPay’s PSV Cashless Ecosystem Nationwide  2.Integrate Advanced Data & Connectivity Solutions 3.Strengthen GoPay’s Innovation Capacity & Commercial Partnerships
+mediakits.io,Yes ,$140k,"Debt / Revenue financing, Convertible instrument (SAFE/Note), Friends & family / bootstrapped",Yes – actively raising now,Currently fundraising,"Grant funding, Equity investment, Strategic corporate investment (e.g., Safaricom / M-PESA / Corporate VC)",We have a basic financial model but it needs refinement,"Pitch narrative & storytelling, Financial model / unit economics structuring, Valuation strategy / dilution planning, Legal support (term sheets, cap table review, deal structuring), Investor introductions / capital matchmaking, Post-investment governance & reporting",Yes – individual advisor / mentor,N/A,$500K,Networks,"Business Incorporation Documents, Pitch Deck",Advisory Board,Not yet,Not great,None,"Akuna Group, Heva Fund, Vested World",4,CEO | 50%,Kick off a raise,No,No,Corporate Income Tax,No,No,"Company structure (e.g., holding company, subsidiaries, shareholding setup), Intellectual property (IP protection, trademarks, patents), Contracting and partnership agreements, Data protection & privacy compliance (e.g., GDPR, NDPR, CBK regulations)",Yes – basic incorporation but needs restructuring,Yes – basic incorporation but needs restructuring,Occasional support / case-by-case,"Group masterclass/structured legal playbook (e.g., “How to structure for scale or investment”), 1:1 advisory sessions (case-specific guidance), Document review & template support (MoUs, shareholder agreements, etc.), Compliance checklist or readiness diagnostic, Legal partner matchmaking for long-term support","Fundraising / term sheet negotiation, Corporate partnership or pilot agreement, Expansion into new markets (cross-border legal setup), Hiring across multiple jurisdictions",Secure IP filings,2025,Karl,karl@eapen.io,Kofisi Square,mediakits.io,Access to Credits / Staff,"MediaKits.io is a creator-first, AI-powered platform redefining how creators and brands collaborate. Designed to simplify the business side of the creator economy, the platform helps users design, share, and manage professional media kits with real-time insights and automated workflows. AWS should consider us as our use case is global.",N/A,N/A,N/A,ASAP,Vercel,<$100,ASAP,"AWS Shield, Route 53, CloudFront, S3, EC2",Not yet established ,Not yet established ,9/30/2026,Does not offer high-availability,Linux,N/A,N/A,N/A,3,eapen,"One-on-one advisory sessions (deep dive with an expert), Group workshops/masterclasses (learning with peers), Roundtable discussions/peer learning exchanges, Office-hours style drop-in sessions, Done-with-you implementation clinics (e.g. build dashboards/pitch deck/pricing live)",Medium involvement – recurring check-ins and accountability,"Business Development, HR, Legal, Fundraising ",Fundraising | Sales,"Go-To-Market / Sales / Distribution Strategy, Partnership Structuring / Corporate Deal Advisory, Financial Modeling / Fundraising / Investor Readiness, Legal / Compliance / Data Protection, Leadership / Team / Operations",Fundraising | Distribution & Wallet Integration | Safaricom as Corporate Client,Capital | Partnership with Safaricom Teams ,Fundraising ,Transforming lives through our product touch points both on the creator side and business side,Revenue,User Data,GA,No,Export from GA,Not yet,No,"Cap raise, Safaricom a b2b customer as a market signal, creator workshops ","Cap raise, distribution, b2b line revenue growth"
+Leta,Yes,8.4 million USD,"Equity investment (angel, VC, syndicate)",Not raising / Not applicable,N/A,No external funding needed — focused on profitability,We have a basic financial model but it needs refinement,"Financial model / unit economics structuring, Valuation strategy / dilution planning, Investor introductions / capital matchmaking",Yes – active strategic investor,N/A,N/A,N/A,"Business Plan, Financial Model, Audited Financials, Management Accounts, Business Incorporation Documents, Comprehensive Capitalization Table, Pitch Deck",Board of Directors,"Yes. Leta has built relationships with a number of investors through our recent seed round and ongoing ecosystem engagement. We’ve maintained active communication with investors we met through industry networks, and logistics/tech events. These relationships were primarily developed through consistent updates on our traction, one-on-one meetings, and participation in investor-led forums.","We would rate it strong and proactive. Following our seed raise, we’ve focused on transparent, structured communication with our investors through quarterly updates, monthly metrics summaries, and ad hoc engagement when key milestones are achieved. This approach helps us maintain investor confidence while keeping them informed of our progress toward key operational and financial goals.
+","We currently have relationships with our pre-seed investors, including early-stage African-focused VCs and a few logistics-tech angels who participated in our February 2025 round. In addition, we maintain informal relationships with several regional funds and ecosystem partners who expressed interest in participating in future rounds.","While we are not currently fundraising, we plan to deepen relationships with growth-stage VCs and logistics-focused funds that could participate in a future Series A round. This includes investors focused on African supply chain, logistics technology, and SaaS infrastructure, particularly those with follow-on capacity and strategic expertise in scaling across emerging markets.
+",5,"Fundraising discussions are led by the CEO, with support from the COO and Finance Lead. During active fundraising periods, it typically takes up to 60–70% of the CEO’s time. At the current stage (post-pre-seed, not fundraising), it accounts for less than 10–15% of time, primarily dedicated to maintaining investor relations and strategic networking.","Our ideal milestone would be to prepare for the next fundraising phase by: Strengthening our investor pipeline and relationships ahead of a future raise. Preparing a full investor data room with up-to-date metrics, case studies, and financial projections. Refining our fundraising narrative to align with our next growth phase and expansion goals",Yes,No,"Corporate Income Tax, Value Added Tax, PAYE",Yes,No,"Company structure (e.g., holding company, subsidiaries, shareholding setup), Licensing or regulatory approvals (sector-specific), Tax structuring and reporting",Yes – fully incorporated and structured (holding + operating entities),Yes – fully incorporated and structured (holding + operating entities),Yes – in-house counsel,"1:1 advisory sessions (case-specific guidance), Document review & template support (MoUs, shareholder agreements, etc.), Compliance checklist or readiness diagnostic, Legal partner matchmaking for long-term support","Corporate partnership or pilot agreement, Expansion into new markets (cross-border legal setup), Hiring across multiple jurisdictions","To complete an international holding structure review and optimization, ensuring Leta is fully compliant and strategically positioned for future fundraising and expansion. This includes: Aligning tax compliance across operating countries (e.g., Kenya and other African markets).   Preparing documentation to support due diligence readiness for future investors.",2022,Kip Maritim,kip@leta.ai,"Delta Chambers, Chromo Road, Westlands",https://leta.ai/,"Access to technical engineering on cloud, security and scalability",Last mile delivery company that aims to streamline logistics using technology in order to provide efficiency by reducing costs ,N/A,N/A,N/A,N/A,Google Cloud Platform,"$5,000",No plan to migrate but to use as secondary cloud service provider,"EC2, S3, SageMaker, IAM
+","$3,500","$3,500",1/1/2026,High operational costs,Linux,SOC2,"Speed Invest, Chui Ventures",No,8,Leta Technologies,Group workshops/masterclasses (learning with peers),Medium involvement – recurring check-ins and accountability,Enterprise software,"Enterprise sales and partnerships
+We’re focused on deepening our presence in Kenya and expanding across East and Southern Africa. Introductions to enterprise customers, logistics providers, and distribution networks would accelerate growth and unlock new sectors.
+
+Product integrations and telco partnerships
+We’re exploring integrations with Safaricom’s tools—payments, location data, and mobility products—to strengthen our platform, improve customer experience, and enable bundled solutions.
+
+Marketing and visibility
+Leta is ready to scale. Support in sharpening our positioning, amplifying customer success stories, and building credibility in new markets would help us reach the right customers, talent, and investors.","Product Strategy / UX / Technical Architecture, Go-To-Market / Sales / Distribution Strategy, Financial Modeling / Fundraising / Investor Readiness, Leadership / Team / Operations","Enterprise sales and partnerships
+We’re focused on deepening our presence in Kenya and expanding across East and Southern Africa. Introductions to enterprise customers, logistics providers, and distribution networks would accelerate growth and unlock new sectors.
+
+Product integrations and telco partnerships
+We’re exploring integrations with Safaricom’s tools—payments, location data, and mobility products—to strengthen our platform, improve customer experience, and enable bundled solutions.
+
+Marketing and visibility
+Leta is ready to scale. Support in sharpening our positioning, amplifying customer success stories, and building credibility in new markets would help us reach the right customers, talent, and investors.","Technical guidance on product integrations
+
+Strategic introductions to partners and enterprise customers
+
+Marketing support to refine positioning and build visibility",Refining our enterprise sales playbook and securing qualified leads through the Safaricom network.,"We’re excited to build with Safaricom, explore meaningful product integrations, and gain access to a broader network of customers, partners, and mentors who can help us scale smarter and faster.","Revenue growth
+
+Number of active enterprise clients
+
+Customer retention and satisfaction
+
+Operational efficiency improvements (e.g. reduced delivery costs, better route optimization)
+
+Feature adoption and platform usage","Delivery volumes and trip-level data
+
+Fleet utilization and driver performance
+
+Revenue and client billing
+
+Feature usage metrics
+
+Customer feedback and issue resolution
+
+Sales pipeline and conversion metrics","Survey and feedback tools, physical customer visits and conversations, in-house analytics dashboard","Yes. Our operations and product teams are skilled in performance tracking, impact measurement, and building data feedback loops into product and process improvement.","Daily, monthly, quarterly, and annually",No,"Yes, monthly","Enterprise sales and partnerships
+We’re focused on deepening our presence in Kenya and expanding across East and Southern Africa. Introductions to enterprise customers, logistics providers, and distribution networks would accelerate growth and unlock new sectors.
+
+Product integrations and telco partnerships
+We’re exploring integrations with Safaricom’s tools—payments, location data, and mobility products—to strengthen our platform, improve customer experience, and enable bundled solutions.
+
+Marketing and visibility
+Leta is ready to scale. Support in sharpening our positioning, amplifying customer success stories, and building credibility in new markets would help us reach the right customers, talent, and investors.","Enterprise sales and partnerships, product integrations, telco partnerships"
+QuePay,No,N/A,None,Yes – actively raising now,Currently fundraising,"Grant funding, Equity investment, Venture debt / revenue-based financing, Strategic corporate investment (e.g., Safaricom / M-PESA / Corporate VC)",We have a basic financial model but it needs refinement,"Pitch narrative & storytelling, Financial model / unit economics structuring, Valuation strategy / dilution planning, Legal support (term sheets, cap table review, deal structuring), Investor introductions / capital matchmaking",No – but seeking one,N/A,$100k-$200k,N/A,"Business Plan, Financial Model, Management Accounts, Business Incorporation Documents, Comprehensive Capitalization Table, Pitch Deck",None,"Not yet, working on it",N/A,None,Yes we are open to any potential investors,5,"Victor Boit, 2 days a week",Manage to secure funding,No,No,"Corporate Income Tax, Value Added Tax, PAYE",No,In progress,"Intellectual property (IP protection, trademarks, patents), Contracting and partnership agreements, Data protection & privacy compliance (e.g., GDPR, NDPR, CBK regulations), Licensing or regulatory approvals (sector-specific)",Yes – basic incorporation but needs restructuring,Yes – basic incorporation but needs restructuring,None currently,"Group masterclass/structured legal playbook (e.g., “How to structure for scale or investment”), 1:1 advisory sessions (case-specific guidance), Document review & template support (MoUs, shareholder agreements, etc.), Compliance checklist or readiness diagnostic, Legal partner matchmaking for long-term support","Fundraising / term sheet negotiation, Corporate partnership or pilot agreement, Expansion into new markets (cross-border legal setup)",Complete IP registration and complete data protection compliance.,2025,Brian Kirinyet,kirinyet@quepay.co.ke,"09, Chandaria Innovation Center, Thika Road, Nairobi.",https://quepay.co.ke/,Technical support with migration and access to credits,QuePay is a startup offering payment solutions for automated systems this bundles a hardware device integrated with a platform that records and relays business transactions in real time. We’re focused on expanding our solution offering to multiple users and markets and this will require a lot of compute resources. Support from AWS would help us scale.,None,None,None,2 days,Digital Ocean,$100,As soon as possible,"AWS IoT core, S3 and EC2",$200,"$5,000",12/31/2027,Does not provide tailored IoT services,Linux,GDPR,None,No,5,QuePay,"One-on-one advisory sessions (deep dive with an expert), Group workshops/masterclasses (learning with peers), Roundtable discussions/peer learning exchanges, Office-hours style drop-in sessions, Done-with-you implementation clinics (e.g. build dashboards/pitch deck/pricing live)",High involvement – hands-on co-building / project-style engagement,"Financial expertise
+Business development
+Sales and marketing","Investor readiness/Fundraising
+Distribution Strategies","Partnership Structuring / Corporate Deal Advisory, Financial Modeling / Fundraising / Investor Readiness, Legal / Compliance / Data Protection","Fundraising
+Brand/Product Marketing
+Partnership - product development and market linkages","Expert advisory
+Funding/ Investor introductions",Investor readiness,Participating in the program and learning from the stakeholders,"Improvements in service accessibility - having achieved penetration into new markets and increased adoption of our solution.
+We use a combination of operational, financial and social impact metrics for example merchant revenue growth to assess our broader community impact.","Merchant information like name, shop name and location
+Transaction details - time and amount
+Payment method
+Expenses by cost and category",The QuePay platform,Yes,Monthly,Yes,"Yes, monthly","Success for us would mean having built strong strategic partnerships, refined our business model for rapid scaling and positioning QuePay for our next funding and regional expansion phase.","Market Expansion, Investment readiness and Technical scale-up."
+Weplay Arcade,No,None,Personal Financing ,Yes – planning to raise soon,3-6 months,"Grant funding, Equity investment, Venture debt / revenue-based financing, Strategic corporate investment (e.g., Safaricom / M-PESA / Corporate VC)","We have a basic financial model but it needs refinement, We have a complete investor data room prepared","Pitch narrative & storytelling, Financial model / unit economics structuring, Valuation strategy / dilution planning, Legal support (term sheets, cap table review, deal structuring), Investor introductions / capital matchmaking, Post-investment governance & reporting",No – but seeking one,n/a,"2,000,000 usd",n/a,"Business Plan, Financial Model, Business Incorporation Documents, Comprehensive Capitalization Table, Pitch Deck",Advisory Board,none,n/a,n/a,yes,4,none,Build investor pipeline and kick off raise.,No,No,"Corporate Income Tax, PAYE",No,Yes,"Company structure (e.g., holding company, subsidiaries, shareholding setup), Intellectual property (IP protection, trademarks, patents), Contracting and partnership agreements",Yes – basic incorporation but needs restructuring,Yes – basic incorporation but needs restructuring,Yes – external law firm or consultant,"Group masterclass/structured legal playbook (e.g., “How to structure for scale or investment”), 1:1 advisory sessions (case-specific guidance), Document review & template support (MoUs, shareholder agreements, etc.), Compliance checklist or readiness diagnostic, Legal partner matchmaking for long-term support","Fundraising / term sheet negotiation, Corporate partnership or pilot agreement, Expansion into new markets (cross-border legal setup), Hiring across multiple jurisdictions",Have tax structures in place that favour esport gaming and frameworks for regulations at bulb,September 2021,Rohit Tatu,rtatu@weplayarcade.com,"Mandera Road 304, Kileleshwa, Nairobi, Kenya",https://www.weplayarcade.com,"During the accelerator, Weplay Arcade aims to achieve the following milestones:
+	1.	Refine Go-to-Market Strategy – Strengthen our user acquisition and monetization models for regional scale.
+	2.	Secure Key Partnerships – Finalize collaborations with telecom operators and gaming publishers to expand reach.
+	3.	Optimize Product Performance – Improve scalability, wallet reliability, and in-app engagement features.
+	4.	Investor Readiness – Develop an updated pitch deck, financial model, and valuation framework for fundraising.
+	5.	User Growth – Increase from 10,000 to 50,000 active users through marketing and community-driven growth.","Weplay Arcade, founded in September 2021, is a mobile-first social esports platform where players across Africa can play, compete, and earn. After a long development phase, we’re now launching publicly with 10,000+ early users.
+
+AWS credits will help strengthen our cloud infrastructure, improving scalability, security, and performance. We’re seeking to join AWS for technical support and resources as we scale Weplay Arcade into Africa’s leading esports platform.",none,none,none,2 weeks,Google Cloud,1000 usd,October 2025,n/a,> 5000 usd,5000 usd,10/31/2025,Cannot scale,Windows,None,None,None,4,Weplay Arcade,One-on-one advisory sessions (deep dive with an expert),High involvement – hands-on co-building / project-style engagement,System Architecture Engineer  ,Tap into their experience and knowledge base,"Product Strategy / UX / Technical Architecture, Go-To-Market / Sales / Distribution Strategy, Partnership Structuring / Corporate Deal Advisory, Financial Modeling / Fundraising / Investor Readiness, Legal / Compliance / Data Protection, Leadership / Team / Operations","• Partnership and Distribution 
+• Marketing & Growth Support
+• Funding Access","• Mentorship & Strategy: Guidance on scaling, product-market fit, and investor readiness.
+• Partnership Facilitation: Introductions to telcos, gaming studios, and regional partners for market access.
+• Marketing & Growth Support: Resources to drive user acquisition and brand visibility across new markets.
+• Funding Access: Support in connecting with investors and venture networks for growth capital.
+• Talent & Technical Expertise: Assistance in hiring key talent and improving platform scalability and performance.
+
+This support will help Weplay Arcade scale faster and solidify its position as Africa’s leading social esports platform.",Distribution leading to user acquisition.,"We’re excited to join the Spark Accelerator Program to gain mentorship, technical guidance, and partnerships that will help scale Weplay Arcade across Africa.
+
+It’s a great opportunity to refine our strategy, build key connections, and accelerate our journey toward becoming Africa’s leading social esports platform.
+","Weplay Arcade measures success through key metrics: user growth, engagement, monetization, retention, and performance.
+	•	Active Users: Growth in DAU/MAU.
+	•	Engagement: Games played and session frequency.
+	•	Monetization: Paid games, deposits, and ARPU.
+	•	Retention: 30- & 90-day retention and reactivation.
+	•	Revenue & Performance: Growth in fees, ads, in-app purchases, uptime, and wallet reliability.","Weplay Arcade collects key user and performance data to improve gameplay, engagement, and platform optimization, including:
+• User Data: Basic registration details (username, age range, country), device type, and network data.
+• Gameplay Data: Number of games played, session duration, rankings, and achievements.
+• Transactional Data: Wallet activity, deposits, withdrawals, and reward redemptions.
+• Behavioral Analytics: In-app navigation patterns, feature usage, and retention rates.
+
+All data is anonymized, securely stored, and used strictly to enhance user experience, optimize performance, and ensure fair gameplay.","Weplay Arcade uses a combination of analytics and monitoring tools to track user behavior, engagement, and platform performance, including:
+• Google Analytics & Firebase: For real-time tracking of user sessions, retention, and in-app activity.
+• Google Tag Manager: For marketing and audience insights.
+• Custom Admin Dashboard: Built in-house to monitor gameplay data, wallet transactions, and performance metrics.
+• Surveys & Feedback Forms: To collect user insights on experience and feature improvements.",Yes ,"Weplay Arcade prepares monthly performance reports and conducts weekly KPI reviews on user growth, engagement, and monetization. Quarterly reviews assess long-term goals and partnerships to ensure ongoing alignment and progress.","Yes. Weplay Arcade regularly documents lessons from product updates, marketing campaigns, and user feedback. These insights are stored in our internal knowledge base and reviewed monthly to guide improvements in strategy, user experience, and growth execution.","Yes. Weplay Arcade tracks:
+• Outputs (e.g., users onboarded, games played, tournaments hosted) — measured weekly.
+• Outcomes (e.g., engagement, retention, monetization) — analyzed monthly.
+• Impact (e.g., youth participation, income earned, digital inclusion) — reviewed quarterly.
+
+This ensures we continuously measure progress and align with our mission of empowering Africa’s youth through gaming.","For Weplay Arcade, success means being market-ready, partnership-driven, and investor-attractive. We aim to secure telco and gaming partnerships, refine our strategy, strengthen our team, and attract funding — leaving the program with a scalable, investment-ready model to become Africa’s leading social esports platform.
+","1. Close a distribution partnership with Safaricom, 2. Strengthen company structure and scalability, 3. Position Weplay Arcade for investment"
+Flexpay,Yes,"$900,000","Debt / Revenue financing, Grant funding, Convertible instrument (SAFE/Note)",Yes – actively raising now,Currently fundraising,"Grant funding, Equity investment, Strategic corporate investment (e.g., Safaricom / M-PESA / Corporate VC)",We are already pitching to investors,"Pitch narrative & storytelling, Financial model / unit economics structuring, Legal support (term sheets, cap table review, deal structuring), Investor introductions / capital matchmaking",No – but seeking one,We have debt funding from local bank and we are on track with our payments,"$1,000,000","Our main fundraising challenges have been related to market perception, valuation expectations, and investor liquidity constraints.
+
+Market Perception:
+Many investors initially place FlexPay in the same category as Buy Now, Pay Later (BNPL) companies, without fully understanding our debt-free, savings-based model. This often requires additional effort to educate investors on how Save Now, Buy Later (SNBL) reduces credit risk while promoting financial inclusion.
+
+Valuation Pressure:
+Some investors prefer to negotiate at lower valuations, not fully accounting for our strong unit economics, regulatory positioning, and traction with over 900+ merchant partnerships.
+
+Investor Liquidity:
+In the current funding climate, many investors have limited deployable capital, leading to longer fundraising cycles and delayed commitments despite strong interest.","Financial Model, Audited Financials, Management Accounts, Business Incorporation Documents, Comprehensive Capitalization Table, Pitch Deck",Both,"Yes, we are already actively engaging investors as part of our current fundraising efforts. So far, eight investors have expressed strong interest, and two have already submitted investment terms, which are currently under internal review.","Our current approach to investor relations is effective, as we primarily leverage our existing networks and accelerator connections to secure warm introductions to potential investors.
+
+This strategy has proven successful so far, allowing us to build trust more quickly and engage with investors who are genuinely aligned with our mission and growth strategy. While we continue to refine our communication and reporting structures, our network-driven approach has been instrumental in attracting interest and advancing ongoing discussions.","We have established strong relationships with a mix of venture capital firms, angel investors, and accelerator programs that have supported or engaged with FlexPay.
+
+Our investor network includes:
+
+LoftyInc Capital Management
+
+Renew Capital
+
+Breega
+
+Techstars Accelerator
+
+DEG (Deutsche Investitions- und Entwicklungsgesellschaft)
+
+Google Black Founders Fund
+
+Cairo Angels
+
+Ian Yammy – former CTO of QuadPay (acquired by BNP Paribas)","-Octerra Capital — Early-stage African tech fund, Lagos-based, sector agnostic. 
+
+-Equitable Ventures — Mauritius-based fund focused on early-stage fintech in Africa. 
+Equitable Ventures
+
+-VestedWorld — Invests in agribusiness, consumer products & enabling technologies in Ghana, Kenya, Nigeria. 
+
+
+-AfricInvest — Pan-African investment group with deep experience across North and Sub-Saharan Africa. 
+- 500 Global
+- Elea Foundation
+-Entrepreneurs for Entrepreneurs Africa (E4E)",4,Richard the C.E.O leads the discusions and currently taking like 2 hours a day,"Our ideal fundraising milestone during or shortly after the accelerator is to close at least one of the investors currently in our pipeline and strengthen  existing interests.  We also aim to strengthen our investor readiness by refining our data room, financial model, and pitch materials, ensuring we can move efficiently from discussions to closure with the remaining investors post-program.",Yes,Yes,"Corporate Income Tax, Value Added Tax, PAYE, Excise Duty",Yes,Yes,"Contracting and partnership agreements, Data protection & privacy compliance (e.g., GDPR, NDPR, CBK regulations), Licensing or regulatory approvals (sector-specific), Tax structuring and reporting",Yes – fully incorporated and structured (holding + operating entities),Yes – fully incorporated and structured (holding + operating entities),Yes – external law firm or consultant,"1:1 advisory sessions (case-specific guidance), Document review & template support (MoUs, shareholder agreements, etc.), Compliance checklist or readiness diagnostic","Fundraising / term sheet negotiation, Corporate partnership or pilot agreement, Expansion into new markets (cross-border legal setup), Hiring across multiple jurisdictions","Our key legal and tax milestone during the accelerator is to complete full Data Protection compliance under Kenya’s Data Protection Act (2019) and ensure registration with the Office of the Data Protection Commissioner (ODPC).  In parallel, we aim to finalize our Central Bank of Kenya (CBK) approvals to strengthen regulatory compliance for our payments and Save Now, Buy Later operations.  We also plan to clarify and structure our tax obligations—including Corporate Income Tax, VAT, PAYE, and Excise Duty—and implement efficient internal filing systems.",2017,Moses Gathecha,moses@flexpay.co.ke,info@flexpay.co.ke,www.flexpay.co.ke,"AWS can assist FlexPay by providing technical infrastructure, data intelligence, and growth support to scale our Save Now, Buy Later platform across Africa.
+1.	Cloud Scalability & Reliability:
+Host FlexPay’s API-driven platform on AWS cloud infrastructure to ensure high uptime, fast response times.
+2.	Data & Analytics:
+Leverage AWS tools to analyze customer behavior.
+3.	AI & Personalization:
+Integrate AWS AI/ML services to predict customer savings behavior, send intelligent nudges, and recommend saving goals.
+5.	Startup Funding & Credits:
+Access AWS Activate credits and mentorship to reduce infrastructure costs while accelerating innovation and expansion.
+
+","FlexPay Technologies Ltd is a Kenyan fintech startup founded in 2017, building Africa’s first merchant-embedded Save Now, Buy Later (SNBL) platform, a debt-free alternative to Buy Now, Pay Later.
+We’re seeking AWS Startup  support to scale our technology stack, strengthen data analytics, and accelerate our journey toward becoming Africa’s leading embedded savings and payments infrastructure.",058264278093,superadmin@flexpay.co.ke,n/a,"We are continuously enhancing our product with innovative features such as Save-as-You-Spend APIs and recurring bill savings, hosted on scalable AWS infrastructure to manage increasing transaction volumes securely. We’re seeking AWS Startup support to scale our technology stack, strengthen data analytics, and accelerate our growth toward becoming Africa’s leading embedded savings and payments infrastructure.",AWS,160 for one of the services,Already migrated for some of our services,"EC2, RDS, SQS",2000 Dollars,1000000,10/13/2025,none,Linux,"For compliance with CBK’s Digital Credit Providers and Payment Service Provider (PSP) guidelines:
+
+Key AWS-related actions:
+
+Maintain High Availability (99.9%) — deploy multi-AZ architecture using Amazon EC2 and RDS.
+
+Disaster Recovery (DR): Use AWS Backup and S3 cross-region replication.
+
+Transaction Logging: Store immutable transaction logs in AWS S3 Glacier or DynamoDB Streams.",Google Black Founders,No,8,"FlexPay Save Now, Buy Later Platform (SNBL)","One-on-one advisory sessions (deep dive with an expert), Group workshops/masterclasses (learning with peers), Roundtable discussions/peer learning exchanges, Office-hours style drop-in sessions",High involvement – hands-on co-building / project-style engagement,"We would benefit most from experts with backgrounds in:
+
+Fintech and Embedded Finance (payments, digital lending, and savings platforms)
+
+Partnerships with Telcos & Banks (Safaricom/M-PESA, financial institutions)
+
+Data Analytics & Cloud Architecture (AWS)
+
+Regulatory Compliance & CBK Licensing
+
+Investor Readiness & Fundraising Strategy","-Technical Optimization:
+
+-Product & Growth Strategy:
+-Regulatory & Compliance Readiness:
+-Investor & Fundraising Readiness:
+","Product Strategy / UX / Technical Architecture, Go-To-Market / Sales / Distribution Strategy, Leadership / Team / Operations","If the program focused on just three key priorities over the 14 weeks, the areas that would deliver the most value to FlexPay would be:
+
+Safaricom/M-PESA Integration & Product Co-Creation:
+Successfully launch the joint Save Now, Buy Later product. 
+
+Investor Readiness & Fundraising Closure:
+Strengthen our fundraising strategy.
+
+Data Protection, Compliance & Scalability:
+Achieve full data protection compliance and finalize CBK regulatory approvals.","To achieve our key milestones, we need the accelerator’s support in facilitating strategic introductions and access to relevant ecosystem teams, including:
+
+Safaricom and M-PESA product, API, and partnership teams to accelerate integration and co-creation of the Save Now, Buy Later and Save-as-You-Spend products.
+
+AWS technical and cloud architecture experts to optimize our infrastructure scalability, security, and data analytics setup.
+
+Investor and funding networks to help us close at least one investor currently in our pipeline and attract additional capital.
+
+Additionally, we would benefit from expert guidance on compliance (CBK and data protection) and support in structuring B2C awareness campaigns to drive adoption.","In the first 30 days of the accelerator, we would like expert support in structuring our customer growth and retention strategy.","We’re excited about the opportunity to work closely with industry experts and collaborate with fellow entrepreneurs through the Spark Accelerator Program.
+
+","Core Metrics: MRR, GMV, Active Users (MAU/DAU), Retention & Churn, Conversion Rate, CAC vs LTV, Merchant Growth.","1. Customer Data: Name, phone, email.
+2. Transactional Data: Savings goals, payment history, merchant details, order values, and saving frequency.",Appsflyer and metabase,"Yes. Within our team, we have two members with Monitoring & Evaluation (M&E) knowledge and skills, particularly in data analytics, impact tracking, and performance measurement.","We prepare monthly progress and performance reports to track implementation, measure key milestones, and assess impact across product, operations, and partnerships.
+
+These reports include updates on revenue growth, user activity, merchant performance, and customer retention, supported by data visualizations from Metabase and Firebase Analytics.","Yes, we documents ","We track outputs such as the number of customers onboarded, merchants integrated, and total transactions processed.
+We measure outcomes like customer retention, goal completion rates, and increased merchant sales.
+We assess impact through indicators such as financial inclusion, savings behavior improvement, and reduced reliance on debt among users.
+
+These metrics are monitored and reported monthly.","Success for us at the end of the program would mean being on a clear path to 5x our revenue within the next 12 months.
+
+We aim to co-build with MPESA so as to scale Save Now, Buy Later across Kenya.
+
+Equally, success would mean achieving full investor readiness, and improvement of our Tech","Our top three goals for this accelerator are:  Integration with Safaricom’s Masoko and Offline Retail Shops: Complete the technical and operational integration to enable customers to save and checkout seamlessly via M-PESA across Safaricom’s online and physical stores.  Co-create a Joint Save Now, Buy Later (SNBL) Product: Begin the journey of co-developing a savings-based purchasing solution with Safaricom/M-PESA — including the Save-as-You-Spend feature for recurring and one-off purchases.  Strategic Introductions to Key Merchants and Ecosystem Partners: Secure introductions to leading merchants and distributors in retail, travel, education, and insurance to expand FlexPay’s B2B and B2C distribution network."
+StockApp,No,0,Friends & family / bootstrapped,Yes – planning to raise soon,3-6 months,"Grant funding, Equity investment, Venture debt / revenue-based financing, Strategic corporate investment (e.g., Safaricom / M-PESA / Corporate VC)",We have a basic financial model but it needs refinement,"Pitch narrative & storytelling, Financial model / unit economics structuring, Valuation strategy / dilution planning, Legal support (term sheets, cap table review, deal structuring), Investor introductions / capital matchmaking, Post-investment governance & reporting",No external involvement at the moment,N/A,"$300,000","1. Bootstrapped Operations:
+Having self-funded since inception, most of our growth has come organically — which limits our ability to hire a dedicated fundraising or investor relations team.
+2. Network & Access Constraints:
+As a first-time founder-led company, we’ve had limited access to high-profile investor networks and warm introductions that typically unlock venture funding.","Financial Model, Audited Financials, Pitch Deck",None,"Not at the moment, but we plan to start engaging potential investors soon through accelerator programs, pitch events, and strategic introductions. Our goal is to leverage platforms like the Safaricom Spark Accelerator to build credibility, attract investor interest, and prepare for our first funding round.","We would rate our current approach as early-stage but improving. So far, our focus has been on building traction and strong unit economics rather than active investor engagement. However, we are now developing a structured investor relations strategy — including regular reporting, visibility through accelerator programs, and preparation for upcoming fundraising rounds.","None at the moment but we aim to establish relationships with early-stage venture capital firms, angel investors, and corporate partners aligned with our mission to digitize MSMEs across Africa.","Yes. Over the next 1–3 months, we’d like to connect with early-stage venture capital firms, angel investors, and impact funds that focus on fintech, retail-tech, and MSME digitization in Africa. Specifically, we are interested in networks such as Safaricom’s Spark Fund, Chandaria Capital, Savannah Fund, Future Africa, and Kepple Africa Ventures, which align with our vision and growth stage.",5,"The CEO currently leads all fundraising discussions. We have not yet dedicated significant time to this process, as our focus has been on product growth and traction. However, the time commitment will increase once we begin formal fundraising — particularly in preparing investor materials, engaging prospects, and managing due diligence","To build a strong investor pipeline, kick off our first fundraising round, and close a $300,000 raise during the accelerator or within 3 months after completion. This will be supported by a well-prepared investor data room, financial model, and pitch deck showcasing our traction, scalability, and impact.",No,Yes,N/A,No,Yes,"Company structure (e.g., holding company, subsidiaries, shareholding setup), Intellectual property (IP protection, trademarks, patents), Contracting and partnership agreements, Data protection & privacy compliance (e.g., GDPR, NDPR, CBK regulations), Tax structuring and reporting",Yes – basic incorporation but needs restructuring,Yes – basic incorporation but needs restructuring,Yes – external law firm or consultant,"Group masterclass/structured legal playbook (e.g., “How to structure for scale or investment”), 1:1 advisory sessions (case-specific guidance), Document review & template support (MoUs, shareholder agreements, etc.), Compliance checklist or readiness diagnostic, Legal partner matchmaking for long-term support","Fundraising / term sheet negotiation, Corporate partnership or pilot agreement, Expansion into new markets (cross-border legal setup), Hiring across multiple jurisdictions","To complete data protection and compliance alignment in line with the Kenya Data Protection Act and Safaricom’s security standards, while also ensuring proper tax structuring for cross-border operations in markets ",2022,Simon Mumo,simon@stockapp.africa,"Swahili Pot Hub, Along Nkrumah Rd, Mombasa",https://stockapp.africa/,Get the credits,"StockApp is a retail-tech startup registered in 2022 with a mission to digitize small retail businesses across Africa. Our platform enables MSMEs to manage inventory, track sales, order from suppliers, monitor cash flow, and sell online — all in one app. We are currently refining our AI-powered MVP, which leverages data to automate decision-making and improve business efficiency for retailers.
+
+We are seeking to access AWS Startup funding and join the AWS Accelerator Program to scale our cloud infrastructure, enhance system reliability, and integrate advanced AI/ML capabilities. Partnering with AWS will help us accelerate innovation, improve scalability, and expand our impact across Africa’s $1.5B MSME digital market.",N/A,N/A,N/A,3-6 months,Hetzner Gmbh,225,3-6 Months,"EC2, RDS, S3",0,300,3/13/2026,N/A,Linux,N/A,N/A,N/A,3,StockApp,"One-on-one advisory sessions (deep dive with an expert), Group workshops/masterclasses (learning with peers), Roundtable discussions/peer learning exchanges, Done-with-you implementation clinics (e.g. build dashboards/pitch deck/pricing live)",High involvement – hands-on co-building / project-style engagement,"Yes. We would prefer program experts with experience in:
+
+1. Retail-Tech and MSME Digitization – understanding informal retail operations and B2B supply chains in Africa.
+
+2. Fintech and Payments Integration – particularly in M-PESA, digital wallets, and embedded finance.
+
+3. AI/ML and Cloud Architecture – to guide us in optimizing our AI-driven insights and scaling efficiently on AWS infrastructure.
+
+4. Go-to-Market and Growth Strategy – expertise in scaling SaaS startups and building sustainable distribution models across emerging markets.","1. Product Optimization:
+Refine our product architecture and AI capabilities to enhance performance, scalability, and user experience.
+
+2. Business Model Strengthening:
+Validate and improve our pricing, unit economics, and go-to-market strategy for sustainable revenue growth.
+
+3. Partnership Enablement:
+Gain guidance on forming strategic collaborations — especially with Safaricom, M-PESA, and FMCG suppliers — to expand market reach.
+
+4. Fundraising Readiness:
+Receive mentorship on investor engagement, pitch refinement, and building an effective data room to prepare for our upcoming $300,000 raise.","Go-To-Market / Sales / Distribution Strategy, Partnership Structuring / Corporate Deal Advisory, Financial Modeling / Fundraising / Investor Readiness","1. M-PESA Integration & Strategic Partnerships:
+Achieve full technical integration with M-PESA APIs and establish a working partnership with Safaricom to unlock payments, credit, and distribution opportunities.
+
+2. Fundraising & Investor Readiness:
+Build a compelling investor data room, refine our pitch, and close our $300,000 seed round or secure investor commitments.
+
+3. Growth & Market Expansion Strategy:
+Develop a clear go-to-market and scaling plan to onboard 10,000+ new MSMEs across Kenya, Tanzania, and Uganda through strategic distribution channels.","1. Technical Support:
+Guidance and hands-on assistance in integrating M-PESA APIs and optimizing our cloud infrastructure for scale and reliability.
+
+2. Market Access & Partnerships:
+Support in leveraging Safaricom’s brand and network to reach MSMEs, suppliers, and large corporates such as EABL and Unilever for distribution partnerships.
+
+3. Investor Readiness:
+Mentorship in fundraising strategy, investor relations, and financial modeling to help us close our $300,000 funding round during or shortly after the program.
+
+4. Marketing & Visibility:
+Joint marketing campaigns, media exposure, and product showcases to increase brand awareness and trust among MSMEs.","We want an expert to help us finalize and implement M-PESA payment integration within StockApp — including setup of seamless Lipa na M-PESA, Till, and Paybill reconciliation. This will unlock real-time transaction tracking for MSMEs, simplify cash flow management, and position us for rapid growth across Safaricom’s merchant network.","We’re excited about the opportunity to collaborate directly with Safaricom and M-PESA, integrate into their powerful ecosystem, and learn from world-class experts. This program gives us the platform to scale StockApp’s impact, strengthen our technology, and reach thousands of MSMEs across Kenya and Africa. We’re also eager to gain hands-on mentorship in AI, partnerships, and fundraising to accelerate our growth journey.","1. Active Users: Growth in the number of monthly and daily active MSMEs using StockApp.
+
+2. Revenue Metrics: Monthly Recurring Revenue (MRR) and Customer Lifetime Value (LTV).
+
+3. Retention Rate: Percentage of users retained after 3, 6, and 12 months.
+
+4. Transaction Volume: Total sales and payments processed through the platform.
+
+5. User Satisfaction: Customer feedback scores, app ratings, and referral rates","We currently collect basic user information during registration, including name, email address, phone number, and business name. This data is used primarily for account creation, user support, and personalized in-app experiences. As we scale, we plan to collect additional business activity data (e.g., sales, inventory, and expenses) to enhance insights and user value — all handled in compliance with data protection regulations.","We use in-app data collection through the StockApp mobile and web platforms, supported by Google Firebase for analytics, crash reporting, and user behavior tracking","Currently, we do not have a dedicated Monitoring & Evaluation (M&E) specialist on the team",Monthly ,Not really at the moment,"Yes, we capture and measure key outputs, outcomes, and impact metrics such as user growth, revenue performance, and business efficiency improvements among MSMEs. This is done quarterly","Success at the end of the program would mean achieving a full M-PESA integration, closing our $300,000 fundraising round, and expanding StockApp’s reach to over 10,000 active MSMEs. It would also mean building strong partnerships with Safaricom, suppliers, and financial institutions — positioning StockApp as a trusted digital backbone for small businesses across Kenya and Africa.","Top 3 Goals for the Accelerator:  1. M-PESA Integration: Achieve full technical integration with M-PESA APIs to enable seamless payments, reconciliation, and merchant credit access within StockApp.  2. Fundraising Readiness: Close our $300,000 funding round or secure firm investor commitments through improved investor readiness, visibility, and mentorship.  3. Market Expansion: Scale our user base to 10,000 active MSMEs across Kenya, Tanzania, and Uganda through strategic partnerships and Safaricom’s distribution network."
+Incourage,Yes,Around $2.5M,"Equity investment (angel, VC, syndicate), Convertible instrument (SAFE/Note)",Yes – planning to raise soon,3-6 months,"Grant funding, Venture debt / revenue-based financing, Strategic corporate investment (e.g., Safaricom / M-PESA / Corporate VC)","We have a complete investor data room prepared, We are already pitching to investors",Investor introductions / capital matchmaking,No – but seeking one,no,$1M,External environmental becomes bad.,"Business Plan, Financial Model, Audited Financials, Management Accounts, Business Incorporation Documents, Comprehensive Capitalization Table, Pitch Deck",Board of Directors,Existing investors refer.,We believe our approach is reasonably strong. We provide monthly written reports to our investors and hold a one-hour virtual meeting once a month for a scheduled update and discussion.,We have not yet engaged in substantive discussions with many local VCs (Venture Capital firms).,We aim to connect with all active local VCs and relevant local strategic corporate partners (Corporate/VCs) in the next 1–3 months.,4,"The CEO, Kuni, currently leads the fundraising discussions. When actively fundraising, he dedicates approximately 70% of his time to this effort. Moving forward, however, we plan to shift the main responsibility to the corporate team member at our holding company in Japan.","Our immediate goal is to have direct face-to-face discussions with potential investors.  However, our most significant objective is to execute a small equity round (seed or pre-seed) with M-PESA/Safaricom, with an eye toward a potential future M&A.",Yes,Yes,"Corporate Income Tax, Turnover Tax, Value Added Tax, PAYE, Excise Duty",No,Yes,"Company structure (e.g., holding company, subsidiaries, shareholding setup), Intellectual property (IP protection, trademarks, patents), Contracting and partnership agreements, Data protection & privacy compliance (e.g., GDPR, NDPR, CBK regulations), Licensing or regulatory approvals (sector-specific), Tax structuring and reporting",Yes – fully incorporated and structured (holding + operating entities),Yes – fully incorporated and structured (holding + operating entities),Yes – in-house counsel,Legal partner matchmaking for long-term support,"Fundraising / term sheet negotiation, Corporate partnership or pilot agreement",so far no.,2021,Grace CPO,grace.n@incourage.co.ke,"11th Floor, KCS House, Mama Ngina Street",https://incourage.insure/,Any.,We provide opportunities 10x passive income to our partners to bring an online platform selling insurance policies.,n/a,n/a,ok.,anytime,Digital Ocean,"1,000-2,000",anytime,don't know.,"$1,500","15,000",12/31/2026,Does not offer high-availability,Linux,none,none,yes,around 10,Incourage,Done-with-you implementation clinics (e.g. build dashboards/pitch deck/pricing live),Light touch – general guidance / sounding board,Tech and partnership.,Our primary goal is to successfully establish a partnership with M-PESA/Safaricom.,"Product Strategy / UX / Technical Architecture, Go-To-Market / Sales / Distribution Strategy, Partnership Structuring / Corporate Deal Advisory","The three priority areas would be:
+1,Partnership (specifically M-PESA/Safaricom collaboration)
+2, Fundraising
+3, Product (refinement and feature implementation)",n/a,none,"We are most excited about having business discussions with key stakeholders from M-PESA/Safaricom and Sumitomo Corporation, with whom we have not previously had engagement. We are also looking forward to meeting fellow entrepreneurs who are striving toward similar goals.",no,no,no,no,no,no,no,n/a,n/a
+DigiTax,Yes,$1.2M,Convertible instrument (SAFE/Note),Not raising / Not applicable,12 months,"Grant funding, Strategic corporate investment (e.g., Safaricom / M-PESA / Corporate VC)","We have a complete investor data room prepared, We are already pitching to investors",Investor introductions / capital matchmaking,Yes – active strategic investor,N/A,"$500,000",We're not currently fundraising however investor for early stage startups in Africa was low majority of 2024,"Business Plan, Financial Model, Audited Financials, Management Accounts, Business Incorporation Documents, Comprehensive Capitalization Table, Pitch Deck",Board of Directors,"Yes.
+
+We have a running list of investors that we engage con",Strong -  both current investors and potential investors receive regular updates on company performance,"FrontEnd Ventures
+Equitable Ventures
+Higa VC
+CRE Ventures","Flourish Ventures
+4DX
+Sumitomo
+Safaricom VC",5,William Githui (CFO) - 50% of his time,Engaging with investors mentioned above,Yes,Yes,"Corporate Income Tax, Value Added Tax, PAYE",Yes,Yes,"Licensing or regulatory approvals (sector-specific), Tax structuring and reporting",Yes – fully incorporated and structured (holding + operating entities),Yes – fully incorporated and structured (holding + operating entities),Yes – external law firm or consultant,"1:1 advisory sessions (case-specific guidance), Legal partner matchmaking for long-term support","Fundraising / term sheet negotiation, Corporate partnership or pilot agreement, Expansion into new markets (cross-border legal setup), Hiring across multiple jurisdictions",ESOP structuring for employees,2022,Caine Wanjau,caine@namiri.tech,"4th Floor, Delta Annex off Waiyaki Way",https://digitax.tech/,Addressed previously in terms of product support required,"Year founded - 2022
+Credits to extend runway is our primary interest",N/A,N/A,"Current credits - $50,000 from Kitsilano Technologies - not utilised",Not sure how to respond to this ,GCP,4000,TBD,TBD,TBD,TBD,12/31/2026,ISO certification requirements for certain jurisdictions that we are currently undergoing,Windows,N/A,N/A,"N/A only from the Tech Safari Pitching Competition where we got the $50,000 credits from Kitsilano",16,DigiTax App,"One-on-one advisory sessions (deep dive with an expert), Group workshops/masterclasses (learning with peers), Roundtable discussions/peer learning exchanges, Office-hours style drop-in sessions",High involvement – hands-on co-building / project-style engagement,"1. Banking partnerships
+2. SME Marketing
+3. Enterprise sales
+4. Countrywide distribution",Unlocking revenue and clearly communicating to the target audience,"Product Strategy / UX / Technical Architecture, Go-To-Market / Sales / Distribution Strategy, Legal / Compliance / Data Protection","1. DigiTax awareness across the country across all businesses and individuals Safaricom interacts with
+2. Reverse Invoicing contract with Safaricom
+3. Automated/Streamlined onboarding on eTIMS and DigiTax","1. Marketing resources across all channels
+2. Engaging Safaricom Public Sector team for KRA API's to streamline onboarding
+3. Engagement with all relevant stakeholders from finance and Agent operations to enable the reverse invoicing opportunity 
+4. Introductions to potential investors",Streamlined/automated onboarding through KRA API'ss,"1. Revenue opportunities by providing our services to Safaricom
+2. Tapping into Safaricom's rich customer base for distribuition
+3. Learning from experts
+4. Brand validation by associating with Safaricom","1. Monthly Recurring Revenue
+2. Customer retention
+3. Number of customers
+4. Gross Profit
+5. NPS
+6. Employee satisfaction","Invoice data - buyer/seller, items, price, stock, quantities sold, time and date of transactions","CRM, Analytics tools, billing tools",Yes,Monthly,No,"Yes, monthly","1. Increased Monthly Recurring Revenue
+2. Higher Customer retention
+3. Increased Number of customers
+4. Higher Gross Profit
+5. Higher NPS
+6. Increased Employee satisfaction",1. DigiTax awareness across the country across all businesses and individuals Safaricom interacts with 2. Reverse Invoicing contract with Safaricom 3. Automated/Streamlined onboarding on eTIMS and DigiTax
